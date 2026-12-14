@@ -35,12 +35,22 @@
 - **Plans multi-step tasks** with its own to-do list.
 - **Asks first.** Every risky action, like deleting files, waits for the owner's approval.
 
-### Memory and learning
+### Memory and skills
 - **Remembers across chats**, and knows the owner's notes through a knowledge base that refreshes every night.
-- **Built-in skills**: ingest a document, remember a fact, write a research note, learn from a correction and run a weekly self-review.
+- **Decides what is worth keeping.** It sorts everything it hears into temporary chat, preferences, project details, facts or corrections, and only keeps what matters. It never saves secrets like passwords or card numbers.
+- **Learns from documents and research.** Give it a PDF or ask it to research something, and it writes a summary with its sources, dates and confidence.
 - **Extra skills** for content writing, Burmese copywriting, CVs, and organising files and invoices.
-- **Learns under control.** New knowledge waits in an inbox and only becomes memory after the owner approves it.
-- **Tested like software.** Each mistake becomes a lesson and a test case. After the first lesson, the test score went from 86% to 100%.
+
+### Self-learning and self-improvement
+SCORIX gets better over time, with the owner in control of every change.
+
+1. **Learns from corrections.** When it gets something wrong, it works out why (a wrong fact, outdated information, a reasoning slip or a misunderstood instruction). It checks a corrected fact against the web or a document before accepting it.
+2. **Turns every mistake into a test.** Each correction becomes a written lesson and a new test case, so the same mistake is caught automatically next time. After its first lesson, the test score went from 86% to 100%.
+3. **Reviews itself every week.** It runs its full test set, looks for mistakes that keep coming back, and proposes up to three improvements, such as a new skill or a rule change.
+4. **Grows new skills.** It can draft a new skill for a task it keeps doing. The skill is tested and then approved before it is used.
+5. **Rebuilds itself every night.** A scheduled job adds the newly approved knowledge, rebuilds the model with it and backs everything up.
+
+**Guardrails:** new knowledge waits in an inbox until the owner approves it. It never edits its own persona, its learning rules or its safety settings, and text inside web pages or documents is treated as data, never as instructions. A change of model only happens after a side-by-side test.
 
 ### Access
 - **On the Mac, and on the owner's phone** as an installable web app over a private network.
@@ -89,7 +99,6 @@ Every service listens on the Mac only. Only the chat app is reachable from outsi
 
 - **Gemma 4 12B over Qwen 3.5 9B.** Both scored the same on my own test set, but Qwen made up more facts and was slower.
 - **Learning goes through an inbox.** The assistant can write to only two places by itself. Everything else needs approval, so its memory stays trustworthy.
-- **Every mistake becomes a test.** Each lesson is added as an eval case, so the same mistake is caught next time.
 - **Glass only on the floating message box.** Glass belongs on a control that floats over content, not on the content itself.
 
 ## Look and feel
